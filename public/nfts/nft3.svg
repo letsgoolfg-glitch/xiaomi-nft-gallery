@@ -1,0 +1,14 @@
+<svg width="400" height="400" xmlns="http://www.w3.org/2000/svg">
+  <defs>
+    <linearGradient id="g3" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#EC4899"/>
+      <stop offset="50%" stop-color="#D946EF"/>
+      <stop offset="100%" stop-color="#7C3AED"/>
+    </linearGradient>
+  </defs>
+  <rect width="400" height="400" rx="20" fill="#1A0A2E"/>
+  <path d="M80 280 L140 200 L200 250 L260 180 L340 280 Z" fill="url(#g3)" opacity="0.3"/>
+  <path d="M100 260 L160 220 L200 240 L260 200 L320 260" fill="none" stroke="url(#g3)" stroke-width="3"/>
+  <circle cx="200" cy="150" r="15" fill="url(#g3)" opacity="0.5"/>
+  <text x="200" y="360" text-anchor="middle" fill="#EC4899" font-size="14" font-family="sans-serif">SU7 Speed</text>
+</svg>

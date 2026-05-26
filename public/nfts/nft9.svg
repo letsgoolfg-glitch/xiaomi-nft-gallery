@@ -1,0 +1,8 @@
+<svg width="400" height="400" xmlns="http://www.w3.org/2000/svg">
+  <defs><linearGradient id="g9" x1="0%" y1="0%" x2="100%" y2="100%"><stop offset="0%" stop-color="#D946EF"/><stop offset="100%" stop-color="#F43F5E"/></linearGradient></defs>
+  <rect width="400" height="400" rx="20" fill="#1A0A2E"/>
+  <circle cx="200" cy="180" r="80" fill="url(#g9)" opacity="0.15"/>
+  <rect x="120" y="100" width="160" height="160" rx="20" fill="#0D0015" stroke="url(#g9)" stroke-width="2"/>
+  <circle cx="200" cy="180" r="25" fill="url(#g9)" opacity="0.5"/>
+  <text x="200" y="360" text-anchor="middle" fill="#D946EF" font-size="14" font-family="sans-serif">CyberDog 2</text>
+</svg>
